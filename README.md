@@ -5,6 +5,8 @@ amount to bank. A web app that installs on a phone and works without a connectio
 
 **Live:** https://noodlebenji2960.github.io/cash-counter/
 
+[![Deploy](https://github.com/noodlebenji2960/cash-counter/actions/workflows/deploy.yml/badge.svg)](https://github.com/noodlebenji2960/cash-counter/actions/workflows/deploy.yml)
+
 ## What it does
 
 - **Tills.** Type a quantity, a total or (for coins) a weight for each euro note and coin; the
